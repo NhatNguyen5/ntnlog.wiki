@@ -1,4 +1,4 @@
-# ntnlog
+# ntnlog — Next‐To‐Nothing Logging for Python
 
 Lightweight Python logger with timestamped file output, caller stack tracing, and working-directory-scoped file utilities. Next-To-Nothing setup — just import and log.
 
